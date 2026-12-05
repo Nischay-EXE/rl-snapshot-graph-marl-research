@@ -1,0 +1,27 @@
+{
+  "episodes": 4000,
+  "seeds": 3,
+  "n_eval": 16,
+  "log_every": 500,
+  "outdir": "data",
+  "tag": "smoke",
+  "elapsed_s": 60.89795899391174,
+  "metrics": [
+    "latency",
+    "latency_p50",
+    "latency_p90",
+    "latency_p99",
+    "cold_rate",
+    "throughput",
+    "utilization",
+    "f1",
+    "queue"
+  ],
+  "methods": [
+    "Snapshot",
+    "PID",
+    "RNN",
+    "RL",
+    "Hybrid"
+  ]
+}

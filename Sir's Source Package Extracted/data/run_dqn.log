@@ -1,0 +1,14 @@
+  dqn-compare seed 1/4 (293.1s)
+  dqn-compare seed 2/4 (577.5s)
+  dqn-compare seed 3/4 (838.2s)
+  dqn-compare seed 4/4 (1054.0s)
+
+=== DQN vs others (mean over seeds/workloads) ===
+latency      Snap=  48.7 PID=  48.5 RNN=  54.4 DQN=  48.2 RL=  48.8 Hybr=  48.7
+latency_p99  Snap=  54.6 PID=  53.2 RNN= 116.7 DQN=  51.7 RL=  54.6 Hybr=  53.8
+cold_rate    Snap=   3.9 PID=   3.2 RNN=  15.5 DQN=   1.7 RL=   4.3 Hybr=   4.0
+throughput   Snap= 100.0 PID= 100.0 RNN=  90.8 DQN=  99.9 RL=  99.9 Hybr= 100.0
+utilization  Snap=  81.1 PID=  81.1 RNN=  76.3 DQN=  79.7 RL=  87.0 Hybr=  87.0
+f1           Snap=  87.7 PID=  87.9 RNN=  80.1 DQN=  87.9 RL=  91.0 Hybr=  91.2
+queue        Snap=   1.6 PID=   1.0 RNN=   7.3 DQN=   0.3 RL=   1.7 Hybr=   1.6
+DONE dqn-compare: 1054.0s

@@ -1,0 +1,8 @@
+name: rlsnapshot-marl
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - matplotlib

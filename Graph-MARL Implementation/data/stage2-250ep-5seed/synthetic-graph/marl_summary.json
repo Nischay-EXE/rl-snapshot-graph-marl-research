@@ -1,0 +1,105 @@
+{
+  "episodes": 250,
+  "seeds": 5,
+  "n_eval": 10,
+  "workloads": [
+    "bursty",
+    "periodic",
+    "mixed"
+  ],
+  "weights": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "metrics": [
+    "latency",
+    "latency_p50",
+    "latency_p90",
+    "latency_p99",
+    "cold_rate",
+    "throughput",
+    "utilization",
+    "f1",
+    "queue"
+  ],
+  "summary": {
+    "Snapshot": {
+      "latency": 48.67782467213012,
+      "latency_p50": 48.016405488456655,
+      "latency_p90": 50.11260580294512,
+      "latency_p99": 54.33705295026927,
+      "cold_rate": 3.884601953833773,
+      "throughput": 99.97433101183512,
+      "utilization": 81.0395785631549,
+      "f1": 87.66989309344237,
+      "queue": 1.5438051621354825
+    },
+    "PID": {
+      "latency": 48.48319846786442,
+      "latency_p50": 48.00039747249684,
+      "latency_p90": 49.555565660312595,
+      "latency_p99": 53.05428789753479,
+      "cold_rate": 3.3046036306421773,
+      "throughput": 99.98315341508338,
+      "utilization": 80.99439315169775,
+      "f1": 87.83636780278597,
+      "queue": 0.9812411759657808
+    },
+    "RNN": {
+      "latency": 54.377910119969926,
+      "latency_p50": 49.528546668331884,
+      "latency_p90": 64.13313087394612,
+      "latency_p99": 116.79966059728291,
+      "cold_rate": 15.540033699597886,
+      "throughput": 90.77030876649087,
+      "utilization": 76.10624006593571,
+      "f1": 79.98438368076296,
+      "queue": 7.161552726702045
+    },
+    "RL-only": {
+      "latency": 48.3868018201571,
+      "latency_p50": 48.032957636194766,
+      "latency_p90": 49.128952058247485,
+      "latency_p99": 52.56167459602949,
+      "cold_rate": 2.7445929431476643,
+      "throughput": 99.90655008998435,
+      "utilization": 83.83923310928306,
+      "f1": 89.89386352205499,
+      "queue": 0.6552934341731396
+    },
+    "RL-Snapshot": {
+      "latency": 48.34587305922646,
+      "latency_p50": 48.028504197483855,
+      "latency_p90": 49.044684952761905,
+      "latency_p99": 52.04544306339766,
+      "cold_rate": 2.5492501705397905,
+      "throughput": 99.98542401721257,
+      "utilization": 83.82377786805633,
+      "f1": 89.978860532931,
+      "queue": 0.6439819730167851
+    },
+    "Graph-MARL": {
+      "latency": 48.145461163417764,
+      "latency_p50": 48.0,
+      "latency_p90": 48.414908357483725,
+      "latency_p99": 50.18924228759957,
+      "cold_rate": 2.8096381947078672,
+      "throughput": 99.94193650803435,
+      "utilization": 73.82163339974011,
+      "f1": 83.60381285128902,
+      "queue": 0.3068593623753066
+    }
+  },
+  "note": "Illustrative synthetic service partition and graph; source paper/repository provide no dependency graph or per-service traces."
+}

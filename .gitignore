@@ -1,0 +1,13 @@
+# Local Python/Conda environments and caches
+**/.conda-env/
+**/.conda-pkgs/
+**/__pycache__/
+**/*.py[cod]
+
+# Large source downloads (download separately using the instructions in the implementation README)
+Graph-MARL Implementation/data/azure2021_raw/
+Graph-MARL Implementation/data/AzureFunctionsInvocationTraceForTwoWeeksJan2021.txt
+Graph-MARL Implementation/data/AzureFunctionsInvocationTraceForTwoWeeksJan2021.rar
+
+# Rejected inner-validation experiment: days 8–10 have no requests for the selected app
+Graph-MARL Implementation/data/azure2021-validation/

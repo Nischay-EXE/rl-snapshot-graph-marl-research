@@ -1,0 +1,27 @@
+{
+  "episodes": 10000,
+  "seeds": 30,
+  "n_eval": 40,
+  "log_every": 500,
+  "outdir": "data",
+  "tag": "main",
+  "elapsed_s": 2198.6250700950623,
+  "metrics": [
+    "latency",
+    "latency_p50",
+    "latency_p90",
+    "latency_p99",
+    "cold_rate",
+    "throughput",
+    "utilization",
+    "f1",
+    "queue"
+  ],
+  "methods": [
+    "Snapshot",
+    "PID",
+    "RNN",
+    "RL",
+    "Hybrid"
+  ]
+}

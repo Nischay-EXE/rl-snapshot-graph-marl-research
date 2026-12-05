@@ -1,0 +1,52 @@
+{
+  "metadata": "C:\\Users\\Nischay Rawat\\Documents\\Codex\\2026-11-17\\referenced-chatgpt-conversation-this-is-an\\research paper project\\Graph-MARL Implementation\\data\\azure2021\\azure2021_trace_metadata.json",
+  "train": "C:\\Users\\Nischay Rawat\\Documents\\Codex\\2026-11-17\\referenced-chatgpt-conversation-this-is-an\\research paper project\\Graph-MARL Implementation\\data\\azure2021\\azure2021_train.csv",
+  "test": "C:\\Users\\Nischay Rawat\\Documents\\Codex\\2026-11-17\\referenced-chatgpt-conversation-this-is-an\\research paper project\\Graph-MARL Implementation\\data\\azure2021\\azure2021_test.csv",
+  "episodes": 5000,
+  "seeds": 5,
+  "lr": 0.001,
+  "device": "cuda",
+  "eps_start": 0.9,
+  "eps_end": 0.05,
+  "target_sync": 20,
+  "no_graph_edges": false,
+  "calibration_percentile": 95,
+  "schedule_seed": 771,
+  "result_schema_version": 2,
+  "selected_app": "96149d3ed4f00afb92f12856101e693e93c4683f030ae6ca6ebfbb7ba5a2a345",
+  "functions": [
+    "89d488538f940c98367ff572230106d1089868bdd379d9e2b9755b679dc186d2",
+    "b89efb5e9d1b7e5900ef441b098d4c8b01600af5e673a9f9d607b3598f0fe548",
+    "c098bb74acb70a0ea1bce98a7090169f3be59a0758389a403d77592aa56ce596",
+    "eefb3a7b86d12c2676276a5dde28099ef6f546a60e5b78e0a1c2b7221baf154d",
+    "1bfbf6e1f849d22a0ece669507eb055525edf6929f273b999d865d52ea086a82",
+    "1cf618f9ee318fecbc31aa059ded8328581b9a9b092f1069b9f7679b6f89e52e",
+    "e5298aafdbabecd1465ab0eeb24d7633ac7de0284f7ee075209b119c297a3622",
+    "254e344f41e07122c693f596eb7c61d457dc35f1878b367c42b22065bbb7ddf7",
+    "9fd88dd6adc8c5f21bdadd84a85c353bfc101fdb299a401cc1165b91200fc04d",
+    "c1bc5981d099cb4d951a4a6265e56ddf6905c67260ce963f428bdb1e89f1a88f",
+    "af660d9bc9d54182b4f97d6c240e25e4fdb4525e4daa56efc8bfad33ad96f38f",
+    "045cdc95c14c599e25a832fec0fd78f9b7a26f099f4de4d0642069587f9b9efb",
+    "701171a459a106d12254618827d46d04995eddde1724048ad193ae0da0c75095",
+    "4bf5fd8a9b67ce909198bc05a39ff908a84733dd5bd7844732936bd4b21b3f21",
+    "a0d3cdeeed1197121d32d59cebd7eb949eec4953a688d92d3ccf6462ddda2dd3"
+  ],
+  "train_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "test_days": [
+    11,
+    12,
+    13,
+    14
+  ]
+}

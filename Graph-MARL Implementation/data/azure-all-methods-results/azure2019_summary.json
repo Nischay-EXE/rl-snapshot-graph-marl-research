@@ -1,0 +1,132 @@
+{
+  "episodes": 100,
+  "seeds": 3,
+  "train_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "test_days": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "epochs_per_day": 200,
+  "load_scale": 0.0001156878858936639,
+  "load_scale_method": "C_max / training aggregate p95; no test-day data used",
+  "functions": [
+    "5315be05fc3b21a3f483ed0759bce825764dcf8a762623a1d94ff63f9d9ce4cc",
+    "47658c9cff05caaffd85722b6f81dd163f680f03d4026474a098f966e2f528b3",
+    "6d8c538ebd95dff5cce305674c7f0b3bdaf9bce30b0e8951e4e622129fdea73d"
+  ],
+  "coordination_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "summary": {
+    "Snapshot": {
+      "latency": 50.65463447570801,
+      "latency_p50": 48.02654266357422,
+      "latency_p90": 59.13250732421875,
+      "latency_p99": 62.41611862182617,
+      "cold_rate": 0.9206431359052658,
+      "throughput": 100.00000381469727,
+      "utilization": 98.66662216186523,
+      "f1": 98.87256240844727,
+      "queue": 8.585500597953796
+    },
+    "PID": {
+      "latency": 49.561960220336914,
+      "latency_p50": 48.117177963256836,
+      "latency_p90": 54.18179130554199,
+      "latency_p99": 56.99594593048096,
+      "cold_rate": 0.8679462969303131,
+      "throughput": 100.00000381469727,
+      "utilization": 98.61532402038574,
+      "f1": 98.87301826477051,
+      "queue": 4.734376639127731
+    },
+    "RNN": {
+      "latency": 54.70253690083822,
+      "latency_p50": 48.92678006490072,
+      "latency_p90": 65.10916805267334,
+      "latency_p99": 93.25693194071452,
+      "cold_rate": 2.2175327936808267,
+      "throughput": 99.12999661763509,
+      "utilization": 96.69290669759114,
+      "f1": 97.23440361022949,
+      "queue": 16.707974314689636
+    },
+    "RL-only": {
+      "latency": 48.94414520263672,
+      "latency_p50": 48.0,
+      "latency_p90": 51.896586418151855,
+      "latency_p99": 54.86865425109863,
+      "cold_rate": 0.44941727817058563,
+      "throughput": 100.00000381469727,
+      "utilization": 96.38597742716472,
+      "f1": 97.94252332051595,
+      "queue": 2.934821344912052
+    },
+    "RL-Snapshot": {
+      "latency": 49.14041042327881,
+      "latency_p50": 48.0,
+      "latency_p90": 52.87041759490967,
+      "latency_p99": 55.83208084106445,
+      "cold_rate": 0.46150022000074387,
+      "throughput": 100.00000381469727,
+      "utilization": 96.46931139628093,
+      "f1": 97.97970326741536,
+      "queue": 3.6239849776029587
+    },
+    "Graph-MARL": {
+      "latency": 49.14700196195337,
+      "latency_p50": 48.0,
+      "latency_p90": 49.28263258584341,
+      "latency_p99": 66.21121385597229,
+      "cold_rate": 1.0842417180248687,
+      "throughput": 99.93432343173504,
+      "utilization": 92.22281671299123,
+      "f1": 95.41818438746105,
+      "queue": 3.617027710000673
+    }
+  },
+  "limitations": [
+    "Azure measures invocations per minute; this adapter sums counts into equal-duration simulator epochs.",
+    "The paper's simulator supplies queue, capacity, cold-start, and latency behavior; these are not observed in this invocation trace.",
+    "Azure allocates resources at application level; per-function agent capacity is an extension abstraction sharing one aggregate app capacity bound.",
+    "Function-call dependencies are absent; graph edges are an explicit coordination assumption.",
+    "Training days are resampled by episode; held-out days remain separate.",
+    "The paper's simulator supplies outcome physics; only workload invocations come from Azure."
+  ]
+}

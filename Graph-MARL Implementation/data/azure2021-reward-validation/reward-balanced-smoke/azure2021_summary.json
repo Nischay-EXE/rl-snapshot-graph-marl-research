@@ -1,0 +1,311 @@
+{
+  "completed_seeds": [
+    0
+  ],
+  "data_source": "Azure Functions Invocation Trace 2021, official AzurePublicDataset release",
+  "episodes": 1,
+  "seeds": 1,
+  "training_days": [
+    2,
+    3
+  ],
+  "evaluation_days": [
+    4
+  ],
+  "evaluation_split": "validation",
+  "heldout_days": [],
+  "epochs_per_day": 288,
+  "seconds_per_epoch": 300,
+  "selected_app": "96149d3ed4f00afb92f12856101e693e93c4683f030ae6ca6ebfbb7ba5a2a345",
+  "functions": [
+    "89d488538f940c98367ff572230106d1089868bdd379d9e2b9755b679dc186d2",
+    "b89efb5e9d1b7e5900ef441b098d4c8b01600af5e673a9f9d607b3598f0fe548",
+    "c098bb74acb70a0ea1bce98a7090169f3be59a0758389a403d77592aa56ce596",
+    "eefb3a7b86d12c2676276a5dde28099ef6f546a60e5b78e0a1c2b7221baf154d",
+    "1bfbf6e1f849d22a0ece669507eb055525edf6929f273b999d865d52ea086a82",
+    "1cf618f9ee318fecbc31aa059ded8328581b9a9b092f1069b9f7679b6f89e52e",
+    "e5298aafdbabecd1465ab0eeb24d7633ac7de0284f7ee075209b119c297a3622",
+    "254e344f41e07122c693f596eb7c61d457dc35f1878b367c42b22065bbb7ddf7",
+    "9fd88dd6adc8c5f21bdadd84a85c353bfc101fdb299a401cc1165b91200fc04d",
+    "c1bc5981d099cb4d951a4a6265e56ddf6905c67260ce963f428bdb1e89f1a88f",
+    "af660d9bc9d54182b4f97d6c240e25e4fdb4525e4daa56efc8bfad33ad96f38f",
+    "045cdc95c14c599e25a832fec0fd78f9b7a26f099f4de4d0642069587f9b9efb",
+    "701171a459a106d12254618827d46d04995eddde1724048ad193ae0da0c75095",
+    "4bf5fd8a9b67ce909198bc05a39ff908a84733dd5bd7844732936bd4b21b3f21",
+    "a0d3cdeeed1197121d32d59cebd7eb949eec4953a688d92d3ccf6462ddda2dd3"
+  ],
+  "coordination_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      12,
+      11
+    ]
+  ],
+  "graph_enabled": true,
+  "graph_semantics": "Symmetric demand-similarity coordination graph from training days only. Edges indicate correlated invocation patterns; they are not observed function-call or service-dependency links.",
+  "graph_method": {
+    "name": "training_only_demand_similarity",
+    "similarity": "Pearson correlation of log1p 5-minute invocation counts",
+    "selection": "Symmetric union of each function's top-k qualifying neighbors",
+    "neighbors_per_function": 2,
+    "minimum_correlation": 0.25,
+    "minimum_coactive_bins": 10,
+    "training_days_used": [
+      2,
+      3
+    ],
+    "training_bins_used": 576,
+    "observed_dependency_graph": false
+  },
+  "graph_reward_overrides": {
+    "beta_r": 8.4,
+    "rho": 2.0,
+    "gamma": null,
+    "kappa": null
+  },
+  "graph_reward_effective": {
+    "alpha": 1.0,
+    "beta_r": 8.4,
+    "gamma": 1.2,
+    "delta_r": 0.5,
+    "rho": 2.0,
+    "kappa": 0.8
+  },
+  "device": "cuda",
+  "load_scale": 0.10058675607711651,
+  "load_scale_method": "C_max / training aggregate p95; held-out data not used",
+  "summary_aggregation": "Unweighted mean over seed/test-day rows with positive workload_demand; zero-demand days remain in the CSV but are excluded from summary and plots.",
+  "summary": {
+    "Snapshot": {
+      "latency": 51.887332916259766,
+      "latency_p50": 48.0,
+      "latency_p90": 60.23306655883789,
+      "latency_p99": 98.14817810058594,
+      "cold_rate": 9.909862518310547,
+      "throughput": 99.03805541992188,
+      "utilization": 69.05502319335938,
+      "f1": 78.18241882324219,
+      "queue": 5.959432601928711
+    },
+    "PID": {
+      "latency": 51.30615234375,
+      "latency_p50": 48.0,
+      "latency_p90": 58.58866500854492,
+      "latency_p99": 104.50614929199219,
+      "cold_rate": 8.448781967163086,
+      "throughput": 99.10745239257812,
+      "utilization": 68.43071746826172,
+      "f1": 78.32029724121094,
+      "queue": 4.8324875831604
+    },
+    "RNN": {
+      "latency": 64.32969665527344,
+      "latency_p50": 51.66147994995117,
+      "latency_p90": 95.99076843261719,
+      "latency_p99": 190.23680114746094,
+      "cold_rate": 20.074975967407227,
+      "throughput": 89.44145202636719,
+      "utilization": 73.72403717041016,
+      "f1": 76.69940948486328,
+      "queue": 16.16478729248047
+    },
+    "RL-only": {
+      "latency": 65.92656707763672,
+      "latency_p50": 53.68547821044922,
+      "latency_p90": 105.11380004882812,
+      "latency_p99": 222.22528076171875,
+      "cold_rate": 23.191904067993164,
+      "throughput": 88.02690124511719,
+      "utilization": 81.90924072265625,
+      "f1": 79.27670288085938,
+      "queue": 16.004188537597656
+    },
+    "RL-Snapshot": {
+      "latency": 61.09412384033203,
+      "latency_p50": 52.22614669799805,
+      "latency_p90": 76.39618682861328,
+      "latency_p99": 195.0664825439453,
+      "cold_rate": 19.658761978149414,
+      "throughput": 92.86490631103516,
+      "utilization": 79.35327911376953,
+      "f1": 79.84420776367188,
+      "queue": 15.198739051818848
+    },
+    "Graph-MARL": {
+      "latency": 48.54663478059166,
+      "latency_p50": 48.0,
+      "latency_p90": 49.124004671764375,
+      "latency_p99": 57.8933622075082,
+      "cold_rate": 15.094894688688727,
+      "throughput": 96.63707500182997,
+      "utilization": 60.320588589499216,
+      "f1": 70.53195325242827,
+      "queue": 0.7640471435193387
+    }
+  },
+  "limitations": [
+    "The trace provides invocation start/end timing and duration, but no observed queue, capacity, cold-start, or provisioning outcomes.",
+    "Unseen held-out functions are excluded to avoid using test-period information in agent selection.",
+    "The paper simulator supplies queue, capacity, latency, cold-start, and reward behavior; reported outcomes are trace-driven simulations, not measurements from Azure.",
+    "Azure does not provide function-call dependency links in this release; graph structure is an explicit coordination assumption.",
+    "Graph edges are a demand-similarity proxy computed from training days only; they do not represent observed function-call dependencies.",
+    "Train days are sampled with replacement for each training episode; held-out days remain separate.",
+    "Every method uses the same aggregate workload trace on each held-out day; Graph-MARL additionally receives the per-function split.",
+    "Reward, service capacity, latency, queueing, and cold-start outcomes come from the unchanged simulator."
+  ]
+}

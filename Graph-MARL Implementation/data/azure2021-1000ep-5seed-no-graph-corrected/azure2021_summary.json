@@ -1,0 +1,133 @@
+{
+  "completed_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "data_source": "Azure Functions Invocation Trace 2021, official AzurePublicDataset release",
+  "episodes": 1000,
+  "seeds": 5,
+  "training_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "heldout_days": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "epochs_per_day": 288,
+  "seconds_per_epoch": 300,
+  "selected_app": "96149d3ed4f00afb92f12856101e693e93c4683f030ae6ca6ebfbb7ba5a2a345",
+  "functions": [
+    "89d488538f940c98367ff572230106d1089868bdd379d9e2b9755b679dc186d2",
+    "b89efb5e9d1b7e5900ef441b098d4c8b01600af5e673a9f9d607b3598f0fe548",
+    "c098bb74acb70a0ea1bce98a7090169f3be59a0758389a403d77592aa56ce596",
+    "eefb3a7b86d12c2676276a5dde28099ef6f546a60e5b78e0a1c2b7221baf154d",
+    "1bfbf6e1f849d22a0ece669507eb055525edf6929f273b999d865d52ea086a82",
+    "1cf618f9ee318fecbc31aa059ded8328581b9a9b092f1069b9f7679b6f89e52e",
+    "e5298aafdbabecd1465ab0eeb24d7633ac7de0284f7ee075209b119c297a3622",
+    "254e344f41e07122c693f596eb7c61d457dc35f1878b367c42b22065bbb7ddf7",
+    "9fd88dd6adc8c5f21bdadd84a85c353bfc101fdb299a401cc1165b91200fc04d",
+    "c1bc5981d099cb4d951a4a6265e56ddf6905c67260ce963f428bdb1e89f1a88f",
+    "af660d9bc9d54182b4f97d6c240e25e4fdb4525e4daa56efc8bfad33ad96f38f",
+    "045cdc95c14c599e25a832fec0fd78f9b7a26f099f4de4d0642069587f9b9efb",
+    "701171a459a106d12254618827d46d04995eddde1724048ad193ae0da0c75095",
+    "4bf5fd8a9b67ce909198bc05a39ff908a84733dd5bd7844732936bd4b21b3f21",
+    "a0d3cdeeed1197121d32d59cebd7eb949eec4953a688d92d3ccf6462ddda2dd3"
+  ],
+  "coordination_edges": [],
+  "graph_enabled": false,
+  "device": "cuda",
+  "load_scale": 0.12269938650306748,
+  "load_scale_method": "C_max / training aggregate p95; held-out data not used",
+  "summary_aggregation": "Unweighted mean over seed/test-day rows with positive workload_demand; zero-demand days remain in the CSV but are excluded from summary and plots.",
+  "summary": {
+    "Snapshot": {
+      "latency": 52.547411600748696,
+      "latency_p50": 48.0,
+      "latency_p90": 60.761575063069664,
+      "latency_p99": 95.33244323730469,
+      "cold_rate": 25.67165724436442,
+      "throughput": 91.65633900960286,
+      "utilization": 46.443910578886666,
+      "f1": 52.01451953252157,
+      "queue": 7.017449573303263
+    },
+    "PID": {
+      "latency": 52.266981760660805,
+      "latency_p50": 48.0,
+      "latency_p90": 60.159009297688804,
+      "latency_p99": 93.99246724446614,
+      "cold_rate": 24.9839989344279,
+      "throughput": 91.68975321451823,
+      "utilization": 45.85982151826223,
+      "f1": 51.89854737122854,
+      "queue": 6.383421774332722
+    },
+    "RNN": {
+      "latency": 60.45512390136719,
+      "latency_p50": 49.020773315429686,
+      "latency_p90": 89.67265981038412,
+      "latency_p99": 155.32966003417968,
+      "cold_rate": 33.826712163289386,
+      "throughput": 82.79424591064453,
+      "utilization": 47.31664397319158,
+      "f1": 49.02845120429993,
+      "queue": 10.73896056773762
+    },
+    "RL-only": {
+      "latency": 54.61940892537435,
+      "latency_p50": 48.0,
+      "latency_p90": 66.64292704264322,
+      "latency_p99": 137.94588724772134,
+      "cold_rate": 23.217817306518555,
+      "throughput": 92.06026814778646,
+      "utilization": 49.82258121172587,
+      "f1": 53.788544241587324,
+      "queue": 5.850483630845944
+    },
+    "RL-Snapshot": {
+      "latency": 54.170127360026044,
+      "latency_p50": 48.0,
+      "latency_p90": 66.42134653727213,
+      "latency_p99": 126.50179646809896,
+      "cold_rate": 24.131705156962077,
+      "throughput": 92.86291147867838,
+      "utilization": 50.163825964927675,
+      "f1": 54.040505425135294,
+      "queue": 6.233593846733371
+    },
+    "Graph-MARL": {
+      "latency": 48.69174128786778,
+      "latency_p50": 48.0,
+      "latency_p90": 49.53455765122731,
+      "latency_p99": 61.21370608966961,
+      "cold_rate": 24.26545817645473,
+      "throughput": 91.5254865409996,
+      "utilization": 32.92033762110242,
+      "f1": 40.170452347181616,
+      "queue": 0.7486387470328679
+    }
+  },
+  "limitations": [
+    "The trace provides invocation start/end timing and duration, but no observed queue, capacity, cold-start, or provisioning outcomes.",
+    "Unseen held-out functions are excluded to avoid using test-period information in agent selection.",
+    "The paper simulator supplies queue, capacity, latency, cold-start, and reward behavior; reported outcomes are trace-driven simulations, not measurements from Azure.",
+    "Azure does not provide function-call dependency links in this release; graph structure is an explicit coordination assumption.",
+    "Train days are sampled with replacement for each training episode; held-out days remain separate.",
+    "Every method uses the same aggregate workload trace on each held-out day; Graph-MARL additionally receives the per-function split.",
+    "Reward, service capacity, latency, queueing, and cold-start outcomes come from the unchanged simulator."
+  ]
+}

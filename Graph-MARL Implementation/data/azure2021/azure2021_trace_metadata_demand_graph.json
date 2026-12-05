@@ -1,0 +1,388 @@
+{
+  "source": "Azure Functions Invocation Trace 2021, official AzurePublicDataset release",
+  "source_archive": "AzureFunctionsInvocationTraceForTwoWeeksJan2021.rar",
+  "source_file": "AzureFunctionsInvocationTraceForTwoWeeksJan2021.txt",
+  "license": "CC-BY Attribution",
+  "citation": "Yanqi Zhang et al., Faster and Cheaper Serverless Computing on Harvested Resources, SOSP 2021.",
+  "trace_rows": 1980951,
+  "selected_app": "96149d3ed4f00afb92f12856101e693e93c4683f030ae6ca6ebfbb7ba5a2a345",
+  "selection_rule": "Highest-invocation application among apps with at least 3 distinct functions in the training window only.",
+  "selected_training_invocations": 197152,
+  "training_invocations_counted_during_selection": 197152,
+  "selected_heldout_invocations": 102663,
+  "heldout_invocations_excluded_unseen_function": 2,
+  "functions": [
+    "89d488538f940c98367ff572230106d1089868bdd379d9e2b9755b679dc186d2",
+    "b89efb5e9d1b7e5900ef441b098d4c8b01600af5e673a9f9d607b3598f0fe548",
+    "c098bb74acb70a0ea1bce98a7090169f3be59a0758389a403d77592aa56ce596",
+    "eefb3a7b86d12c2676276a5dde28099ef6f546a60e5b78e0a1c2b7221baf154d",
+    "1bfbf6e1f849d22a0ece669507eb055525edf6929f273b999d865d52ea086a82",
+    "1cf618f9ee318fecbc31aa059ded8328581b9a9b092f1069b9f7679b6f89e52e",
+    "e5298aafdbabecd1465ab0eeb24d7633ac7de0284f7ee075209b119c297a3622",
+    "254e344f41e07122c693f596eb7c61d457dc35f1878b367c42b22065bbb7ddf7",
+    "9fd88dd6adc8c5f21bdadd84a85c353bfc101fdb299a401cc1165b91200fc04d",
+    "c1bc5981d099cb4d951a4a6265e56ddf6905c67260ce963f428bdb1e89f1a88f",
+    "af660d9bc9d54182b4f97d6c240e25e4fdb4525e4daa56efc8bfad33ad96f38f",
+    "045cdc95c14c599e25a832fec0fd78f9b7a26f099f4de4d0642069587f9b9efb",
+    "701171a459a106d12254618827d46d04995eddde1724048ad193ae0da0c75095",
+    "4bf5fd8a9b67ce909198bc05a39ff908a84733dd5bd7844732936bd4b21b3f21",
+    "a0d3cdeeed1197121d32d59cebd7eb949eec4953a688d92d3ccf6462ddda2dd3"
+  ],
+  "function_training_invocations": {
+    "89d488538f940c98367ff572230106d1089868bdd379d9e2b9755b679dc186d2": 50724,
+    "b89efb5e9d1b7e5900ef441b098d4c8b01600af5e673a9f9d607b3598f0fe548": 42167,
+    "c098bb74acb70a0ea1bce98a7090169f3be59a0758389a403d77592aa56ce596": 26082,
+    "eefb3a7b86d12c2676276a5dde28099ef6f546a60e5b78e0a1c2b7221baf154d": 26082,
+    "1bfbf6e1f849d22a0ece669507eb055525edf6929f273b999d865d52ea086a82": 20573,
+    "1cf618f9ee318fecbc31aa059ded8328581b9a9b092f1069b9f7679b6f89e52e": 15560,
+    "e5298aafdbabecd1465ab0eeb24d7633ac7de0284f7ee075209b119c297a3622": 15113,
+    "254e344f41e07122c693f596eb7c61d457dc35f1878b367c42b22065bbb7ddf7": 227,
+    "9fd88dd6adc8c5f21bdadd84a85c353bfc101fdb299a401cc1165b91200fc04d": 127,
+    "c1bc5981d099cb4d951a4a6265e56ddf6905c67260ce963f428bdb1e89f1a88f": 123,
+    "af660d9bc9d54182b4f97d6c240e25e4fdb4525e4daa56efc8bfad33ad96f38f": 122,
+    "045cdc95c14c599e25a832fec0fd78f9b7a26f099f4de4d0642069587f9b9efb": 119,
+    "701171a459a106d12254618827d46d04995eddde1724048ad193ae0da0c75095": 119,
+    "4bf5fd8a9b67ce909198bc05a39ff908a84733dd5bd7844732936bd4b21b3f21": 10,
+    "a0d3cdeeed1197121d32d59cebd7eb949eec4953a688d92d3ccf6462ddda2dd3": 4
+  },
+  "train_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "test_days": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "epochs_per_day": 288,
+  "seconds_per_epoch": 300,
+  "arrival_time_definition": "end_timestamp - duration; each invocation is counted in the bin containing its inferred start time.",
+  "duration_use": "Duration is used only to infer start time. The unchanged simulator does not model per-invocation service durations.",
+  "graph_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      12,
+      6
+    ],
+    [
+      12,
+      11
+    ]
+  ],
+  "graph_semantics": "Symmetric demand-similarity coordination graph from training days only. Edges indicate correlated invocation patterns; they are not observed function-call or service-dependency links.",
+  "limitations": [
+    "The trace provides invocation start/end timing and duration, but no observed queue, capacity, cold-start, or provisioning outcomes.",
+    "Unseen held-out functions are excluded to avoid using test-period information in agent selection.",
+    "The paper simulator supplies queue, capacity, latency, cold-start, and reward behavior; reported outcomes are trace-driven simulations, not measurements from Azure.",
+    "Azure does not provide function-call dependency links in this release; graph structure is an explicit coordination assumption.",
+    "Graph edges are a demand-similarity proxy computed from training days only; they do not represent observed function-call dependencies."
+  ],
+  "raw_rows_with_negative_inferred_start_excluded": 0,
+  "raw_rows_outside_selected_horizon_excluded": 0,
+  "train_trace": "azure2021_train.csv",
+  "test_trace": "azure2021_test.csv",
+  "graph_edge_details": [
+    {
+      "source": 0,
+      "target": 1,
+      "pearson_log1p": 0.9969818701443739,
+      "coactive_bins": 566
+    },
+    {
+      "source": 0,
+      "target": 4,
+      "pearson_log1p": 0.9910125539533057,
+      "coactive_bins": 560
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "pearson_log1p": 0.9638823266391671,
+      "coactive_bins": 568
+    },
+    {
+      "source": 1,
+      "target": 3,
+      "pearson_log1p": 0.9638823266391671,
+      "coactive_bins": 568
+    },
+    {
+      "source": 1,
+      "target": 4,
+      "pearson_log1p": 0.9920280797296146,
+      "coactive_bins": 560
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "pearson_log1p": 1.0,
+      "coactive_bins": 580
+    },
+    {
+      "source": 4,
+      "target": 5,
+      "pearson_log1p": 0.9875019887356271,
+      "coactive_bins": 549
+    },
+    {
+      "source": 4,
+      "target": 6,
+      "pearson_log1p": 0.988606547324648,
+      "coactive_bins": 551
+    },
+    {
+      "source": 4,
+      "target": 9,
+      "pearson_log1p": 0.43642071505455315,
+      "coactive_bins": 105
+    },
+    {
+      "source": 5,
+      "target": 6,
+      "pearson_log1p": 0.9940869399093402,
+      "coactive_bins": 551
+    },
+    {
+      "source": 5,
+      "target": 7,
+      "pearson_log1p": 0.49665483978630526,
+      "coactive_bins": 130
+    },
+    {
+      "source": 5,
+      "target": 8,
+      "pearson_log1p": 0.4552724784410201,
+      "coactive_bins": 105
+    },
+    {
+      "source": 5,
+      "target": 10,
+      "pearson_log1p": 0.4217881955434177,
+      "coactive_bins": 101
+    },
+    {
+      "source": 6,
+      "target": 7,
+      "pearson_log1p": 0.49358446166335823,
+      "coactive_bins": 130
+    },
+    {
+      "source": 6,
+      "target": 8,
+      "pearson_log1p": 0.4533423408887842,
+      "coactive_bins": 106
+    },
+    {
+      "source": 6,
+      "target": 9,
+      "pearson_log1p": 0.4335216438353058,
+      "coactive_bins": 105
+    },
+    {
+      "source": 6,
+      "target": 10,
+      "pearson_log1p": 0.4287565760226451,
+      "coactive_bins": 102
+    },
+    {
+      "source": 6,
+      "target": 11,
+      "pearson_log1p": 0.43140141041672864,
+      "coactive_bins": 105
+    },
+    {
+      "source": 6,
+      "target": 12,
+      "pearson_log1p": 0.43140141041672864,
+      "coactive_bins": 105
+    },
+    {
+      "source": 11,
+      "target": 12,
+      "pearson_log1p": 1.0,
+      "coactive_bins": 105
+    }
+  ],
+  "graph_method": {
+    "name": "training_only_demand_similarity",
+    "similarity": "Pearson correlation of log1p 5-minute invocation counts",
+    "selection": "Symmetric union of each function's top-k qualifying neighbors",
+    "neighbors_per_function": 2,
+    "minimum_correlation": 0.25,
+    "minimum_coactive_bins": 10,
+    "training_days_used": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "training_bins_used": 2880,
+    "observed_dependency_graph": false
+  }
+}

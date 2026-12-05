@@ -1,0 +1,72 @@
+{
+  "source": "Azure Functions Trace 2019, official AzurePublicDataset release",
+  "source_archive": "azurefunctions_dataset2019.tar.xz",
+  "license": "CC-BY Attribution; cite Serverless in the Wild (USENIX ATC 2020).",
+  "selected_app": {
+    "HashOwner": "104f438d72947b49216b97034e44c8f80e90b58c41c08afdad10f25a6eb1af7d",
+    "HashApp": "734bb9a04a1d2e6917f75e46c093a6c95d114970e624b9975b98bad86c12f14b"
+  },
+  "app_selection": "Busiest application with at least n_functions in day 1; selection uses training data only.",
+  "day1_total_invocations_for_app": 91582836.0,
+  "day1_function_count": 8,
+  "functions": [
+    "5315be05fc3b21a3f483ed0759bce825764dcf8a762623a1d94ff63f9d9ce4cc",
+    "47658c9cff05caaffd85722b6f81dd163f680f03d4026474a098f966e2f528b3",
+    "6d8c538ebd95dff5cce305674c7f0b3bdaf9bce30b0e8951e4e622129fdea73d"
+  ],
+  "graph_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "graph_semantics": "Complete directed coordination graph among selected functions. Azure trace has no call dependency edges; these are assumed communication links for MARL, not measured function dependencies.",
+  "train_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "test_days": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "epochs_per_day": 200,
+  "minutes_per_epoch_approx": 7.2,
+  "train_trace": "azure2019_train.csv",
+  "test_trace": "azure2019_test.csv",
+  "limitations": [
+    "Azure measures invocations per minute; this adapter sums counts into equal-duration simulator epochs.",
+    "The paper's simulator supplies queue, capacity, cold-start, and latency behavior; these are not observed in this invocation trace.",
+    "Azure allocates resources at application level; per-function agent capacity is an extension abstraction sharing one aggregate app capacity bound.",
+    "Function-call dependencies are absent; graph edges are an explicit coordination assumption."
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "run_config": {
+    "metadata": "C:\\Users\\Nischay Rawat\\Documents\\Codex\\2026-11-17\\referenced-chatgpt-conversation-this-is-an\\research paper project\\Graph-MARL Implementation\\data\\azure2021\\azure2021_trace_metadata_demand_graph.json",
+    "train": "C:\\Users\\Nischay Rawat\\Documents\\Codex\\2026-11-17\\referenced-chatgpt-conversation-this-is-an\\research paper project\\Graph-MARL Implementation\\data\\azure2021\\azure2021_train.csv",
+    "test": "C:\\Users\\Nischay Rawat\\Documents\\Codex\\2026-11-17\\referenced-chatgpt-conversation-this-is-an\\research paper project\\Graph-MARL Implementation\\data\\azure2021\\azure2021_test.csv",
+    "episodes": 5000,
+    "seeds": 5,
+    "lr": 0.001,
+    "device": "cuda",
+    "eps_start": 0.9,
+    "eps_end": 0.05,
+    "target_sync": 20,
+    "no_graph_edges": false,
+    "calibration_percentile": 95,
+    "schedule_seed": 771,
+    "result_schema_version": 2,
+    "selected_app": "96149d3ed4f00afb92f12856101e693e93c4683f030ae6ca6ebfbb7ba5a2a345",
+    "functions": [
+      "89d488538f940c98367ff572230106d1089868bdd379d9e2b9755b679dc186d2",
+      "b89efb5e9d1b7e5900ef441b098d4c8b01600af5e673a9f9d607b3598f0fe548",
+      "c098bb74acb70a0ea1bce98a7090169f3be59a0758389a403d77592aa56ce596",
+      "eefb3a7b86d12c2676276a5dde28099ef6f546a60e5b78e0a1c2b7221baf154d",
+      "1bfbf6e1f849d22a0ece669507eb055525edf6929f273b999d865d52ea086a82",
+      "1cf618f9ee318fecbc31aa059ded8328581b9a9b092f1069b9f7679b6f89e52e",
+      "e5298aafdbabecd1465ab0eeb24d7633ac7de0284f7ee075209b119c297a3622",
+      "254e344f41e07122c693f596eb7c61d457dc35f1878b367c42b22065bbb7ddf7",
+      "9fd88dd6adc8c5f21bdadd84a85c353bfc101fdb299a401cc1165b91200fc04d",
+      "c1bc5981d099cb4d951a4a6265e56ddf6905c67260ce963f428bdb1e89f1a88f",
+      "af660d9bc9d54182b4f97d6c240e25e4fdb4525e4daa56efc8bfad33ad96f38f",
+      "045cdc95c14c599e25a832fec0fd78f9b7a26f099f4de4d0642069587f9b9efb",
+      "701171a459a106d12254618827d46d04995eddde1724048ad193ae0da0c75095",
+      "4bf5fd8a9b67ce909198bc05a39ff908a84733dd5bd7844732936bd4b21b3f21",
+      "a0d3cdeeed1197121d32d59cebd7eb949eec4953a688d92d3ccf6462ddda2dd3"
+    ],
+    "train_days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "test_days": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "graph_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        11
+      ]
+    ],
+    "graph_semantics": "Symmetric demand-similarity coordination graph from training days only. Edges indicate correlated invocation patterns; they are not observed function-call or service-dependency links.",
+    "graph_method": {
+      "name": "training_only_demand_similarity",
+      "similarity": "Pearson correlation of log1p 5-minute invocation counts",
+      "selection": "Symmetric union of each function's top-k qualifying neighbors",
+      "neighbors_per_function": 2,
+      "minimum_correlation": 0.25,
+      "minimum_coactive_bins": 10,
+      "training_days_used": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "training_bins_used": 2880,
+      "observed_dependency_graph": false
+    }
+  },
+  "completed_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "rows_saved": 120,
+  "partial_summary": {
+    "Snapshot": {
+      "latency": 52.547411600748696,
+      "latency_p50": 48.0,
+      "latency_p90": 60.761575063069664,
+      "latency_p99": 95.33244323730469,
+      "cold_rate": 25.67165724436442,
+      "throughput": 91.65633900960286,
+      "utilization": 46.443910578886666,
+      "f1": 52.01451953252157,
+      "queue": 7.017449573303263
+    },
+    "PID": {
+      "latency": 52.266981760660805,
+      "latency_p50": 48.0,
+      "latency_p90": 60.159009297688804,
+      "latency_p99": 93.99246724446614,
+      "cold_rate": 24.9839989344279,
+      "throughput": 91.68975321451823,
+      "utilization": 45.85982151826223,
+      "f1": 51.89854737122854,
+      "queue": 6.383421774332722
+    },
+    "RNN": {
+      "latency": 60.45512390136719,
+      "latency_p50": 49.020773315429686,
+      "latency_p90": 89.67265981038412,
+      "latency_p99": 155.32966003417968,
+      "cold_rate": 33.826712163289386,
+      "throughput": 82.79424591064453,
+      "utilization": 47.31664397319158,
+      "f1": 49.02845120429993,
+      "queue": 10.73896056773762
+    },
+    "RL-only": {
+      "latency": 55.12752685546875,
+      "latency_p50": 48.1095952351888,
+      "latency_p90": 68.28705368041992,
+      "latency_p99": 141.43089904785157,
+      "cold_rate": 27.162326304117837,
+      "throughput": 91.67472534179687,
+      "utilization": 50.66960441271464,
+      "f1": 53.86153135299683,
+      "queue": 6.427979180589318
+    },
+    "RL-Snapshot": {
+      "latency": 54.42722396850586,
+      "latency_p50": 48.073859151204424,
+      "latency_p90": 67.3649798075358,
+      "latency_p99": 131.38509724934895,
+      "cold_rate": 27.34815190633138,
+      "throughput": 92.71112060546875,
+      "utilization": 50.65915220578511,
+      "f1": 54.09611194928487,
+      "queue": 6.6557299127181375
+    },
+    "Graph-MARL": {
+      "latency": 48.61200145478833,
+      "latency_p50": 48.0,
+      "latency_p90": 49.17379762054443,
+      "latency_p99": 60.261265979822866,
+      "cold_rate": 20.681135254202683,
+      "throughput": 92.84621849362614,
+      "utilization": 31.177465299430757,
+      "f1": 39.19683973341043,
+      "queue": 0.6975774729958054
+    }
+  }
+}
